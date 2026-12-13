@@ -1,0 +1,1 @@
+Scripts for executor by me, you can paste it in any executor you want :) you can use it with no limit, if u use it in your video, please tell somewhere its my script, etc. (script by UserHost) and link to it
